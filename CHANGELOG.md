@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.1.0](https://github.com/rolehippie/letsencrypt/compare/v3.0.0...v3.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([4be90f1](https://github.com/rolehippie/letsencrypt/commit/4be90f12039a4d6ebbcdf10a8e71bb9ade28b781))
+* automated release update [skip ci] ([d948e23](https://github.com/rolehippie/letsencrypt/commit/d948e23eafb325b5a369d2d2f50937b812a8b769))
+* automated release update [skip ci] ([8212806](https://github.com/rolehippie/letsencrypt/commit/821280638bfc2d43cedf22610c33cf03e78c45b9))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#79](https://github.com/rolehippie/letsencrypt/issues/79)) ([9916b4e](https://github.com/rolehippie/letsencrypt/commit/9916b4eb6ae72a5e4fd5bec9d24d882b1dcbb98c))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#75](https://github.com/rolehippie/letsencrypt/issues/75)) ([0185db5](https://github.com/rolehippie/letsencrypt/commit/0185db5a88f98b1bad898d5afaf667d156a78d92))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#76](https://github.com/rolehippie/letsencrypt/issues/76)) ([29f7c3b](https://github.com/rolehippie/letsencrypt/commit/29f7c3beb71ee20bcbc191151f91a54e436c9dae))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#77](https://github.com/rolehippie/letsencrypt/issues/77)) ([3da0bcb](https://github.com/rolehippie/letsencrypt/commit/3da0bcb0d9e93132092e78ba7b7426c74f0985ce))
+* **mise:** update dependency prek to v0.5.11 ([#74](https://github.com/rolehippie/letsencrypt/issues/74)) ([17aa7c8](https://github.com/rolehippie/letsencrypt/commit/17aa7c8bff849f726129daa5b83fc3db138e5806))
+* **mise:** update dependency prek to v0.5.12 ([#78](https://github.com/rolehippie/letsencrypt/issues/78)) ([534acdf](https://github.com/rolehippie/letsencrypt/commit/534acdfed7ec0bd8fccaa645c30feb308fe30bde))
+* **mise:** update dependency prek to v0.6.1 ([#80](https://github.com/rolehippie/letsencrypt/issues/80)) ([f2e014a](https://github.com/rolehippie/letsencrypt/commit/f2e014a8559c34da39a00aceb68c8b370f8d7f24))
+
 ## [3.0.0](https://github.com/rolehippie/letsencrypt/compare/v2.5.0...v3.0.0) (2026-11-09)
 
 ### Dependencies
